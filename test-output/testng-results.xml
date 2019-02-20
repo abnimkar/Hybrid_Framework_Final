@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="3" passed="3">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Free CRM Application Test Automation Test Suite" duration-ms="132" started-at="2018-12-26T10:55:25Z" finished-at="2018-12-26T10:55:25Z">
+    <groups>
+    </groups>
+    <test name="Free CRM Application Test cases" duration-ms="132" started-at="2018-12-26T10:55:25Z" finished-at="2018-12-26T10:55:25Z">
+      <class name="com.fundtech.qa.ExtentReportListnerNG.Testcase1">
+        <test-method status="PASS" signature="startTest()[pri:0, instance:com.fundtech.qa.ExtentReportListnerNG.Testcase1@4f7d0008]" name="startTest" is-config="true" duration-ms="3" started-at="2018-12-26T10:55:25Z" finished-at="2018-12-26T10:55:25Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method status="PASS" signature="TestingExtentReports1()[pri:0, instance:com.fundtech.qa.ExtentReportListnerNG.Testcase1@4f7d0008]" name="TestingExtentReports1" duration-ms="1" started-at="2018-12-26T10:55:25Z" finished-at="2018-12-26T10:55:25Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestingExtentReports1 -->
+        <test-method status="PASS" signature="startTest()[pri:0, instance:com.fundtech.qa.ExtentReportListnerNG.Testcase1@4f7d0008]" name="startTest" is-config="true" duration-ms="3" started-at="2018-12-26T10:55:25Z" finished-at="2018-12-26T10:55:25Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method status="PASS" signature="TestingExtentReports2()[pri:0, instance:com.fundtech.qa.ExtentReportListnerNG.Testcase1@4f7d0008]" name="TestingExtentReports2" duration-ms="1" started-at="2018-12-26T10:55:25Z" finished-at="2018-12-26T10:55:25Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestingExtentReports2 -->
+      </class> <!-- com.fundtech.qa.ExtentReportListnerNG.Testcase1 -->
+      <class name="com.fundtech.qa.ExtentReportListnerNG.Testcase">
+        <test-method status="PASS" signature="startTest()[pri:0, instance:com.fundtech.qa.ExtentReportListnerNG.Testcase@553f17c]" name="startTest" is-config="true" duration-ms="101" started-at="2018-12-26T10:55:25Z" finished-at="2018-12-26T10:55:25Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method status="PASS" signature="TestingExtentReports()[pri:0, instance:com.fundtech.qa.ExtentReportListnerNG.Testcase@553f17c]" name="TestingExtentReports" duration-ms="5" started-at="2018-12-26T10:55:25Z" finished-at="2018-12-26T10:55:25Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestingExtentReports -->
+      </class> <!-- com.fundtech.qa.ExtentReportListnerNG.Testcase -->
+    </test> <!-- Free CRM Application Test cases -->
+  </suite> <!-- Free CRM Application Test Automation Test Suite -->
+</testng-results>

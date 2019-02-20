@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Free CRM Application Test Automation Test Suite">
+  <test name="Free CRM Application Test cases">
+    <classes>
+     
+     <class name="com.fundtech.qa.ExtentReportListnerNG.Testcase"/>
+     <class name="com.fundtech.qa.ExtentReportListnerNG.Testcase1"/>
+     
+    
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
